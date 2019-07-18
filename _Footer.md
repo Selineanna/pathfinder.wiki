@@ -6,9 +6,7 @@ apt update
 
 apt upgrade
 
-apt install nginx
-
-apt install php7.2-gd php7.2-mysql mysql-server unzip php7.2-dom php7.2-mbstring composer php7.2-curl php-fpm apache2-utils
+apt install nginx php7.2-gd php7.2-mysql mysql-server unzip php7.2-dom php7.2-mbstring composer php7.2-curl php-fpm apache2-utils
 
 Installation: git clone https://github.com/exodus4d/pathfinder.git
 
