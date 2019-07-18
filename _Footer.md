@@ -2,11 +2,19 @@ Requirements:
 apt install php7.2-gd nginx php7.2-mysql mysql-server unzip php7.2-dom php7.2-mbstring composer php7.2-curl
 
 Installation: git clone https://github.com/exodus4d/pathfinder.git
+
 cd /var/www/pathfinder
+
 composer install
+
 cd /etc/nginx
+
 mv nginx.conf nginx.conf_
+
 wget https://gist.github.com/c57064ac55e64b831a31.git // ignore this part: this is the nginx.conf file //
 cd sites-enabled
+
 wget https://gist.githubusercontent.com/exodus4d/791f2742e6b2ee5ef481/raw/3f323aa122e35d8e2cce8959d72e3869e6b53074/pathfinder.conf
+
+
 
