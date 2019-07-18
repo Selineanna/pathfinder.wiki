@@ -28,6 +28,15 @@ mv nginx.conf nginx.conf_
 
 wget https://gist.githubusercontent.com/exodus4d/c57064ac55e64b831a31/raw/472e04c59559c9a63e8d62822d7da22abd06c29f/nginx.conf // ignore this part: this is the nginx.conf file //
 
+sudo nano /etc/nginx/nginx.conf
+
+//EDIT THE PREVIOUS TO LAST LINE //
+
+ include /etc/nginx/sites-enabled/*.conf;
+
+//THE DOWNLOAD FILE'S PATH IS WRONG!!! IT USES _ INSTEAD OF -
+
+
 cd sites-enabled
 
 wget https://gist.githubusercontent.com/exodus4d/791f2742e6b2ee5ef481/raw/3f323aa122e35d8e2cce8959d72e3869e6b53074/pathfinder.conf
