@@ -137,6 +137,8 @@ CHANGE CCP_ESI_URL TO  https://esi.evetech.net
 
 crontab -e
 
+//WHEN PROMPTED FOR A TEXT EDITOR, PRESS 1 FOR NANO//
+
 ***** cd /var/www/pathfinder; sudo -u www-data php index.php /cron >> /var/log/cron-www/pathfinder.log 2>&1
 
 //ADD A SPACE BETWEEN EVERY *
