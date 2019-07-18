@@ -1,4 +1,5 @@
-Requirements:
+Requirements: DO THE REQUIREMENTS COMMAND FIRST BEFORE ANYTHING ELSE
+
 apt install php7.2-gd nginx php7.2-mysql mysql-server unzip php7.2-dom php7.2-mbstring composer php7.2-curl php-fpm
 
 Installation: git clone https://github.com/exodus4d/pathfinder.git
@@ -45,3 +46,28 @@ F2 to save
 cd /var/www
 
 chown -R www-data:www-data pathfinder/*         //this will make www.data user is the default user under ubuntu, and php-fpm
+
+
+
+DATABASE SETUP:
+
+mysql_secure_installation // it doesn't matter where you do this
+// READ EVERYTHING CAREFULLY, AND REMEMBER THE PASSWORDS, AND USERNAMES YOU SET UP HERE!!!!!! //
+
+mysql //just type mysql into the terminal, and it doesn't matter where you are //
+
+CREATE DATABASE pathfinder;
+CREATE DATABASE eve_universe;
+
+
+
+cd /var/www/pathfinder/app
+
+sudo nano environment.ini
+
+//YOU CAN SWAP LINE 7 AND 56, SO LINE 7 IS PRODUCTION, AND 56 IS DEVELOP //
+
+LINE 14 SHOULD BE THE URL subdomain.domain.com //SUBDOMAIN IS THE NAME YOU SET UP IN DNS RECORDS FOR YOUR DOMAIN
+
+
+
