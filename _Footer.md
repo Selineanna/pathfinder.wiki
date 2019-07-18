@@ -104,6 +104,8 @@ sudo nano environment.ini
 
 LINE 14 SHOULD BE THE URL subdomain.domain.com //SUBDOMAIN IS THE NAME YOU SET UP IN DNS RECORDS FOR YOUR DOMAIN //MAKE SURE THERE IS NO TRAILING / AT THE END //
 
+//YOU SHOULD REMOVE  {{@SCHEME}} IN FRONT OF THE URL! THE ONLY THING AFTER THE = SHOULD BE =   PATHFINDER.DOMAIN.COM
+
 DB_UNIVERSE_USER should be pathfinder (that is the name we chose in the mysql database)
 
 DB_UNIVERSE_PASS should be the password you set earlier
