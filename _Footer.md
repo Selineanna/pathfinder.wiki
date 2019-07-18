@@ -54,7 +54,7 @@ line 77 should be     fastcgi_pass unix:/run/php/php7.2-fpm.sock;
 
 F2 to save
 
-sudo /etc/nginx/nginx.conf
+sudo nano /etc/nginx/nginx.conf
 
 edit line 5 user www-data www-data;
 
