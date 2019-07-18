@@ -57,7 +57,17 @@ mysql_secure_installation // it doesn't matter where you do this
 mysql //just type mysql into the terminal, and it doesn't matter where you are //
 
 CREATE DATABASE pathfinder;
+
 CREATE DATABASE eve_universe;
+
+CREATE USER 'pathfinder'@'localhost' IDENTIFIED BY 'password'; // PASWORD MUST HAVE 8 CHARACTERS, ONE UPPER, AND LOWERCASE, AND A SPECIAL CHARACTER // USERNAME DOESN'T HAVE TO BE PATHFINDER //
+
+GRANT ALL PRIVILEGES ON *.* TO 'pathfinder'@'localhost';
+
+FLUSH PRIVILEGES;
+
+\q //this will exit out of mysql
+
 
 
 
@@ -68,6 +78,18 @@ sudo nano environment.ini
 //YOU CAN SWAP LINE 7 AND 56, SO LINE 7 IS PRODUCTION, AND 56 IS DEVELOP //
 
 LINE 14 SHOULD BE THE URL subdomain.domain.com //SUBDOMAIN IS THE NAME YOU SET UP IN DNS RECORDS FOR YOUR DOMAIN
+
+DB_UNIVERSE_USER should be pathfinder (that is the name we chose in the mysql database)
+
+DB_UNIVERSE_PASS should be the password you set earlier
+
+REGISTER https://developers.eveonline.com/applications //Connection type should be Auth & API // SCOPES CAN JUST BE LEFT CLICK MASHED ON // CALLBACK URL SHOULD BE WHATEVER YOU SET YOUR DOMAIN TO BEFORE IN PREVIOUS CONFIG FILES /sso/callbackAuthorization
+
+EXAMPLE: pathfinder.domain.com/sso/callbackAuthorization
+
+//IF YOU SWAPPED LINES 7, AND 56 MAKE SURE TO READ THIS //
+
+
 
 
 
