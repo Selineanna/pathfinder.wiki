@@ -8,6 +8,8 @@ apt upgrade
 
 apt install nginx 
 
+apt install php7.2-curl php7.2-mbstring php7.2- php7.2-dom php7.2-gd unzip
+
 apt install composer
 
 Installation:
