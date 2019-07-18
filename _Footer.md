@@ -70,7 +70,11 @@ chown -R www-data:www-data pathfinder/*
 
 DATABASE SETUP:
 
-mysql_secure_installation // it doesn't matter where you do this
+mysql_secure_installation
+
+//when prompted for the plugin, just press Y
+//you should press Y for all of these
+ // it doesn't matter where you do this
 // READ EVERYTHING CAREFULLY, AND REMEMBER THE PASSWORDS, AND USERNAMES YOU SET UP HERE!!!!!! //
 
 mysql //just type mysql into the terminal, and it doesn't matter where you are //
