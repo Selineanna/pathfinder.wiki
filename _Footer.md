@@ -75,6 +75,12 @@ chown -R www-data:www-data pathfinder/*
 
 //this will make www.data user who is the default user under ubuntu, and php-fpm
 
+sudo nano /etc/php/7.2/cli/php.ini
+
+//FIND ;extension LIST
+
+REMOVE ; IN FRONT OF extension=gd2, extension=mbstring, extension=curl, extension=pdo_mysql
+
 
 
 DATABASE SETUP:
