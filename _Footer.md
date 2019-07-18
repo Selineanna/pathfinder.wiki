@@ -21,8 +21,14 @@ sudo nano pathfinder.conf
 
 #line 11 url www.domain.com // or // subdomain.domain.com
 
-comment out lines from 6 to 30, and lines 34, and 35
+comment out lines from 6 to 30, and lines 34, 35, and 116
 
 #line 38 should be url www.domain.com // or // subdomain.domain.com
 
 line 41 should be root   /var/www/pathfinder;
+
+lines 56, and 57 should be:
+
+  access_log /var/www/pathfinder/public/logs/nginx_access.log main_ext if=$log_production;
+
+  error_log /var/www/pathfinder/public/logs/nginx_error.log warn;
