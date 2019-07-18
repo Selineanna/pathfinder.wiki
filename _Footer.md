@@ -10,9 +10,11 @@ apt install nginx php7.2-gd php7.2-mysql mysql-server unzip php7.2-dom php7.2-mb
 
 Installation:
 
+cd /var/www
+
 git clone https://github.com/exodus4d/pathfinder.git
 
-cd /var/www/pathfinder
+cd pathfinder
 
 composer install
 
