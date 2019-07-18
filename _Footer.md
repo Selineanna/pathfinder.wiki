@@ -62,7 +62,9 @@ F2 to save
 
 cd /var/www
 
-chown -R www-data:www-data pathfinder/*                                      //this will make www.data user is the default user under ubuntu, and php-fpm
+chown -R www-data:www-data pathfinder/* 
+
+//this will make www.data user who is the default user under ubuntu, and php-fpm
 
 
 
