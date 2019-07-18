@@ -11,10 +11,14 @@ cd /etc/nginx
 
 mv nginx.conf nginx.conf_
 
-wget [pathfinder.conf]https://gist.github.com/c57064ac55e64b831a31.git // ignore this part: this is the nginx.conf file //
+wget https://gist.github.com/c57064ac55e64b831a31.git // ignore this part: this is the nginx.conf file //
+
 cd sites-enabled
 
 wget https://gist.githubusercontent.com/exodus4d/791f2742e6b2ee5ef481/raw/3f323aa122e35d8e2cce8959d72e3869e6b53074/pathfinder.conf
 
-
-
+sudo nano pathfinder.conf
+#line 11 url www.domain.com // or // subdomain.domain.com
+comment out lines from 6 to 30, and lines 34, and 35
+#line 38 should be url www.domain.com // or // subdomain.domain.com
+line 41 should be root   /var/www/pathfinder;
