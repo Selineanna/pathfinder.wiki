@@ -32,3 +32,16 @@ lines 56, and 57 should be:
   access_log /var/www/pathfinder/public/logs/nginx_access.log main_ext if=$log_production;
 
   error_log /var/www/pathfinder/public/logs/nginx_error.log warn;
+
+line 77 should be     fastcgi_pass unix:/run/php/php7.2-fpm.sock;
+F2 to save
+
+sudo /etc/nginx/nginx.conf
+
+edit line 5 user www-data www-data;
+
+F2 to save
+
+cd /var/www
+
+chown -R www-data:www-data pathfinder/*         //this will make www.data user is the default user under ubuntu, and php-fpm
