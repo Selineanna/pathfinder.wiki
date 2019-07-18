@@ -34,7 +34,7 @@ wget https://gist.githubusercontent.com/exodus4d/791f2742e6b2ee5ef481/raw/3f323a
 
 sudo nano pathfinder.conf
 
-#line 11 url www.domain.com // or // subdomain.domain.com
+#line 11 url www.domain.com // or // subdomain.domain.com // MAKE SURE THERE IS NO / AT THE END
 
 comment out lines from 6 to 30, and lines 34, 35, and 116
 
