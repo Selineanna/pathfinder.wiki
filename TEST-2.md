@@ -74,7 +74,8 @@ CREATE DATABASE eve_universe;
 
 CREATE USER 'pathfinder'@'localhost' IDENTIFIED BY 'password'; //CHANGE THE PASSWORD, BUT KEEP THE ' '
 
-GRANT ALL PRIVILEGES ON *.* TO 'pathfinder'@'localhost';
+GRANT ALL PRIVILEGES ON pathfinder.* TO 'pathfinder'@'localhost';
+
 
 FLUSH PRIVILEGES;
 
