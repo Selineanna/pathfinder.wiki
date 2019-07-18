@@ -51,6 +51,7 @@ lines 56, and 57 should be:
   error_log /var/www/pathfinder/public/logs/nginx_error.log warn;
 
 line 77 should be     fastcgi_pass unix:/run/php/php7.2-fpm.sock;
+
 F2 to save
 
 sudo /etc/nginx/nginx.conf
