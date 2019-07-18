@@ -42,7 +42,7 @@ cd /etc/nginx
 
 mv nginx.conf nginx.conf_
 
-wget https://gist.githubusercontent.com/exodus4d/c57064ac55e64b831a31/raw/472e04c59559c9a63e8d62822d7da22abd06c29f/nginx.conf
+wget https://gist.githubusercontent.com/Selineanna/7d3d3e8df405a47e30c71f8e51429445/raw/13f34ea0354a9f95ffdef30c9045b9eece669c6a/nginx.conf
 
 sudo nano nginx.conf  // 
 
@@ -50,7 +50,7 @@ change user nginx nginx TO user www-data www-data, and go down to the previous t
 
 cd sites-enabled
 
- wget https://gist.githubusercontent.com/exodus4d/791f2742e6b2ee5ef481/raw/3f323aa122e35d8e2cce8959d72e3869e6b53074/pathfinder.conf
+ wget https://gist.githubusercontent.com/Selineanna/f0e7b21bff63d1e01f36827dc2e642f1/raw/3aeaf71499547a97bebb35f039c76bd372fd5557/pathfinder.conf
 
 sudo nano pathfinder.conf //
 
