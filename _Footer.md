@@ -42,6 +42,8 @@ comment out lines from 6 to 30, and lines 34, 35, and 116
 
 line 41 should be root   /var/www/pathfinder;
 
+lines 49, and 50 should be commented out (put # at the start of the line)
+
 lines 56, and 57 should be:
 
   access_log /var/www/pathfinder/public/logs/nginx_access.log main_ext if=$log_production;
