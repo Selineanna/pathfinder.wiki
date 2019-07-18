@@ -1,4 +1,4 @@
-Requirements: DO THE REQUIREMENTS COMMAND FIRST BEFORE ANYTHING ELSE
+Requirements: DO THE REQUIREMENTS COMMAND FIRST BEFORE ANYTHING ELSE // I WILL BE MENTIONING LINES, TO MAKE IT EASIER TO FOLLOW, YOU CAN GO HERE https://github.com/exodus4d/pathfinder/wiki/Nginx AND https://github.com/exodus4d/pathfinder/tree/master/app TO SEE WHICH LINE I AM TALKING ABOUT IN PARTICULAR FILES //
 
 apt install php7.2-gd nginx php7.2-mysql mysql-server unzip php7.2-dom php7.2-mbstring composer php7.2-curl php-fpm apache2-utils
 
