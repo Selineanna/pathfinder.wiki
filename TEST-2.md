@@ -8,6 +8,8 @@ apt upgrade
 
 apt install nginx 
 
+apt install composer
+
 Installation:
 
 cd /var/www
