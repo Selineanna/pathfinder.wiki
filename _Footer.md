@@ -81,6 +81,12 @@ sudo nano /etc/php/7.2/cli/php.ini
 
 REMOVE ; IN FRONT OF extension=gd2, extension=mbstring, extension=curl, extension=pdo_mysql
 
+cd /etc/php/7.2/fdpm
+
+nano php.ini
+
+//DO THE SAME AS IN THE PREVIOUS PHP.INI FILE //
+
 
 
 DATABASE SETUP:
