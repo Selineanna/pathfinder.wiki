@@ -26,7 +26,7 @@ cd /etc/nginx
 
 mv nginx.conf nginx.conf_
 
-wget https://gist.github.com/c57064ac55e64b831a31.git // ignore this part: this is the nginx.conf file //
+wget https://gist.githubusercontent.com/exodus4d/791f2742e6b2ee5ef481/raw/3f323aa122e35d8e2cce8959d72e3869e6b53074/pathfinder.conf // ignore this part: this is the nginx.conf file //
 
 cd sites-enabled
 
