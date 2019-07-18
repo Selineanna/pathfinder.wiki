@@ -40,7 +40,7 @@ comment out lines from 6 to 30, and lines 34, 35, and 116
 
 #line 38 should be url www.domain.com // or // subdomain.domain.com
 
-line 41 should be root   /var/www/pathfinder;
+line 41 should be root   /var/www/pathfinder/public;
 
 lines 49, and 50 should be commented out (put # at the start of the line)
 
