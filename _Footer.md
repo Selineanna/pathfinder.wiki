@@ -8,6 +8,10 @@ cd /var/www/pathfinder
 
 composer install
 
+cd public
+
+sudo mkdir logs
+
 cd /etc/nginx
 
 mv nginx.conf nginx.conf_
