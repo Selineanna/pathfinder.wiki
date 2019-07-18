@@ -139,6 +139,8 @@ crontab -e
 
 //WHEN PROMPTED FOR A TEXT EDITOR, PRESS 1 FOR NANO//
 
+//SCROLL DOWN TO WHERE THERE ARE NO # AT THE START, AND ADD THE BOTTOM LINE // MAKE SURE TO ADD A SPACE BETWEEN EACH *
+
 ***** cd /var/www/pathfinder; sudo -u www-data php index.php /cron >> /var/log/cron-www/pathfinder.log 2>&1
 
 //ADD A SPACE BETWEEN EVERY *
