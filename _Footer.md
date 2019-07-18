@@ -137,8 +137,9 @@ CHANGE CCP_ESI_URL TO  https://esi.evetech.net
 
 crontab -e
 
-* * * * * cd /var/www/pathfinder; sudo -u www-data php index.php /cron >> /var/log/cron-www/pathfinder.log 2>&1
+***** cd /var/www/pathfinder; sudo -u www-data php index.php /cron >> /var/log/cron-www/pathfinder.log 2>&1
 
+//ADD A SPACE BETWEEN EVERY *
 EXIT OUT OF IT
 
 htpasswd -c /etc/nginx/.setup_pass username //USERNAME CAN BE CHANGED // IF IT COMPLAINS ABOUT APACHE-UTILS, THEN JUST DO SUDO APT INSTALL APACHE2-UTILS, OR WHICHEVER PACKAGE IT WANTS YOU TO INSTALL // REMEMBER THE USERNAME, AND PASSWORD //YOU WILL NEED THEM FOR THE NEXT STEP //
