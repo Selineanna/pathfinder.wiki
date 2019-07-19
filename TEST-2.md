@@ -41,13 +41,9 @@ mv nginx.conf nginx.conf_
 
 wget https://gist.githubusercontent.com/Selineanna/7d3d3e8df405a47e30c71f8e51429445/raw/13f34ea0354a9f95ffdef30c9045b9eece669c6a/nginx.conf
 
-sudo nano nginx.conf  // 
-
-change user nginx nginx TO user www-data www-data, and go down to the previous to last line, and put # at the start of it, and then F2 to save
-
 cd sites-enabled
 
- wget https://gist.githubusercontent.com/Selineanna/f0e7b21bff63d1e01f36827dc2e642f1/raw/3aeaf71499547a97bebb35f039c76bd372fd5557/pathfinder.conf
+wget https://gist.githubusercontent.com/Selineanna/f0e7b21bff63d1e01f36827dc2e642f1/raw/3aeaf71499547a97bebb35f039c76bd372fd5557/pathfinder.conf
 
 sudo nano pathfinder.conf
 
@@ -93,7 +89,9 @@ sudo nano environment.ini
 
 //EDIT LINE 14 with your domain url
 
-//EXAMPLE: URL                         =   staymadandstaybad.com
+//EXAMPLE BELOW//
+
+ URL                         =   staymadandstaybad.com
 
 //DB_PF_USER SHOULD BE PATHFINDER 
 
@@ -117,7 +115,24 @@ htpasswd -c /etc/nginx/.setup_pass username
 
 sudo service nginx restart
 
+
+
+LET'S ENCRYPT INSTRUCTIONS
+
+sudo apt-get update
+
+sudo apt-get install software-properties-common
+
+sudo add-apt-repository universe
+
+sudo add-apt-repository ppa:certbot/certbot
+
+sudo apt-get update
+
+sudo apt-get install certbot python-certbot-nginx 
+
+sudo certbot --nginx
+
+//WHEN IT ASKS YOU ABOUT REDIRECTING MAKE SURE TO PICK NUMBER 2 (REDIRECT EVERYTHING)
+
 IF YOU DID IT CORRECTLY, YOU SHOULD NOW HAVE EVERYTHING WORKING // CONNECT TO YOUR SETUP WITH DOMAIN.COM/SETUP AND ENTER THE CREDENTIALS WE JUST MADE WITH THE htpasswd COMMAND
-
-
-LET'S ENCRYPT INSTRUCTIONS (GETS YOU HTTPS) https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
