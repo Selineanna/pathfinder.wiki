@@ -22,6 +22,10 @@ cd pathfinder
 
 composer install
 
+cd public
+
+mkdir logs
+
 cd /etc/php/7.2/cli
 
 sudo nano php.ini
@@ -33,10 +37,6 @@ Save (F2)
 cd /var/www/pathfinder
 
 composer install
-
-cd public
-
-sudo mkdir logs
 
 cd /etc/nginx
 
