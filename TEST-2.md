@@ -69,7 +69,11 @@ CREATE DATABASE pathfinder;
 
 CREATE DATABASE eve_universe;
 
-CREATE USER 'pathfinder'@'localhost' IDENTIFIED BY 'password'; // WHERE 'PASSWORD' PUT YOUR OWN PASSWORD !!! KEEP ' ' !!!!
+CREATE USER 'pathfinder'@'localhost' IDENTIFIED BY 'password';
+
+// WHERE 'PASSWORD' PUT YOUR OWN PASSWORD !!! KEEP ' ' !!!!
+
+GRANT ALL PRIVILEGES ON pathfinder.* TO 'root'@'localhost';
 
 GRANT ALL PRIVILEGES ON *.* TO 'pathfinder'@'localhost';
 
