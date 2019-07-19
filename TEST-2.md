@@ -34,9 +34,6 @@ FIND ;extension list and remove ; in front of extension=mysql, extension=mbstrin
 
 Save (F2)
 
-cd /var/www/pathfinder
-
-composer install
 
 cd /etc/nginx
 
@@ -52,7 +49,11 @@ cd sites-enabled
 
  wget https://gist.githubusercontent.com/Selineanna/f0e7b21bff63d1e01f36827dc2e642f1/raw/3aeaf71499547a97bebb35f039c76bd372fd5557/pathfinder.conf
 
-sudo nano pathfinder.conf //
+sudo nano pathfinder.conf
+
+//REPLACE THE DOMAIN IN THE CONFIG FILE WITH YOURS//
+
+F2 TO SAVE
 
 sudo apt install php7.2-fpm
 
@@ -81,9 +82,36 @@ FLUSH PRIVILEGES;
 
 \q          // this will exit out of mysql
 
+
+[MAKE YOUR APP HERE](https://developers.eveonline.com/) WE WILL USE THIS IN THE NEXT STEP
+
 cd /var/www/pathfinder/app
 
-sudo nano environment.ini // edit that with the proper info
+sudo nano environment.ini
+
+//edit that with the proper info 
+
+//EDIT LINE 14 with your domain url
+
+//EXAMPLE: URL                         =   staymadandstaybad.com
+
+//DB_PF_USER SHOULD BE PATHFINDER 
+
+//DB_PF_PASS SHOULD BE THE ONE YOU SET UP EARLIER  WHEN WE MADE THE PATHFINDER USER
+
+//DB_UNIVERSE_USER SHOULD BE PATHFINDER, AND THE PASSWORD UNDER DB_UNIVERSE_PASS IS THE SAME AS FOR DB_PF_PASS //
+
+//LINE 9 SHOULD BE [ENVIRONMENT.PRODUCTION]
+
+//LINE 7 SHOULD BE SERVER                      =   PRODUCTION
+
+//LINE 30 SHOULD BE https://login.eveonline.com    // CCP_SSO_CLIENT_ID SHOULD BE THE ONE YOU GOT FROM THE ABOVE LINK //SAME FOR CCP_SSO_SECRET_KEY
+
+//LINE 37 SHOULD BE tranquility
+
+//LINE 83 URL SHOULD BE CHANGED TO https://sisilogin.testeveonline.com
+
+//LINE 90 SHOULD BE singularity
 
 htpasswd -c /etc/nginx/.setup_pass username
 
