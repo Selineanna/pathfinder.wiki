@@ -73,7 +73,7 @@ CREATE USER 'pathfinder'@'localhost' IDENTIFIED BY 'password';
 
 // WHERE 'PASSWORD' PUT YOUR OWN PASSWORD !!! KEEP ' ' !!!!
 
-GRANT ALL PRIVILEGES ON *.* TO 'pathfinder'@'localhost';
+GRANT ALL PRIVILEGES ON * . * TO 'pathfinder'@'localhost';      //REMOVE THE SPACE BETWEEN THE DOT AND BOTH ASTERISKS
 
 FLUSH PRIVILEGES;
 
