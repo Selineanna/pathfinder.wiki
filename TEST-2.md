@@ -90,3 +90,6 @@ htpasswd -c /etc/nginx/.setup_pass username
 sudo service nginx restart
 
 IF YOU DID IT CORRECTLY, YOU SHOULD NOW HAVE EVERYTHING WORKING // CONNECT TO YOUR SETUP WITH DOMAIN.COM/SETUP AND ENTER THE CREDENTIALS WE JUST MADE WITH THE htpasswd COMMAND
+
+
+LET'S ENCRYPT INSTRUCTIONS (GETS YOU HTTPS) https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
