@@ -72,9 +72,14 @@ CREATE DATABASE pathfinder;
 
 CREATE DATABASE eve_universe;
 
-GRANT ALL PRIVILEGES ON pathfinder.* TO 'root'@'localhost';
+CREATE USER 'pathfinder'@'localhost' IDENTIFIED BY 'password'; // WHERE 'PASSWORD' PUT YOUR OWN PASSWORD !!! KEEP ' ' !!!!
+
+GRANT ALL PRIVILEGES ON *.* TO 'pathfinder'@'localhost';
 
 FLUSH PRIVILEGES;
+
+
+\q          // this will exit out of mysql
 
 cd /var/www/pathfinder/app
 
