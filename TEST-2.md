@@ -30,7 +30,7 @@ cd /etc/php/7.2/cli
 
 sudo nano php.ini
 
-FIND ;extension list and remove ; in front of extension=mysql, extension=mbstring, extension=gd2, extension=gd extension=curl,
+FIND ;extension list and remove ; in front of extension=mysql, extension=mbstring, extension=gd2, extension=gd extension=curl, extension=mysqli
 
 Save (F2)
 
