@@ -115,14 +115,6 @@ sudo nano environment.ini
 
 F2 to save
 
-cd /var/www/pathfinder/export/sql
-
-unzip eve_universe.sql.zip
-
-mysql -u pathfinder -p eve_universe < eve_universe.sql
-
-//REPLACE PATHFINDER WITH THE USERNAME THAT YOU MADE FOR THE DATABASE BEFORE //
-
 htpasswd -c /etc/nginx/.setup_pass username
 
 //REPLACE THE USERNAME ABOVE WITH WHATEVER USERNAME YOU WANT // REMEMBER THAT USERNAME //
@@ -136,6 +128,16 @@ sudo service nginx restart
 //SCROLL DOWN TO ADMINISTRATOR AND IMPORT STRUCTURE DATA, AND SHIPS DATA
 
 //ONCE DONE DO THE FOLLOWING
+
+cd /var/www/pathfinder/export/sql
+
+unzip eve_universe.sql.zip
+
+mysql -u pathfinder -p eve_universe < eve_universe.sql
+
+//REPLACE PATHFINDER WITH THE USERNAME THAT YOU MADE FOR THE DATABASE BEFORE //
+
+NOW GO BACK TO /SETUP, AND SCROLL DOWN TO INDEX DATA, AND CLICK ON "BUILD SYSTEM INDEX" //
 
 sudo nano /var/www/pathfinder/app/routes.ini
 
