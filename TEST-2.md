@@ -93,7 +93,11 @@ sudo nano environment.ini
 
 //EXAMPLE BELOW//
 
- URL                         =   staymadandstaybad.com
+ URL                         =   http://staymadandstaybad.com
+
+//MAKE SURE TO MATCH THE URL EXACTLY WITH THE EVE DEVELOPERS APP //
+
+//IF YOU USE HTTP ON THE DEV APP, THE DEPLOYMENT URL HAS TO USE HTTP, SAME GOES FOR HTTPS. IF THE DEV APP USES HTTPS, YOUR DEPLOYMENT URL HAS TO BE HTTPS//
 
 //DB_PF_USER SHOULD BE PATHFINDER 
 
