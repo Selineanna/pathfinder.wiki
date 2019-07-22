@@ -113,6 +113,16 @@ sudo nano environment.ini
 
 //LINE 90 SHOULD BE singularity
 
+F2 to save
+
+cd /var/www/pathfinder/export/sql
+
+unzip eve_universe.sql.zip
+
+mysql -u pathfinder -p eve_universe < eve_universe.sql
+
+//REPLACE PATHFINDER WITH THE USERNAME THAT YOU MADE FOR THE DATABASE BEFORE //
+
 htpasswd -c /etc/nginx/.setup_pass username
 
 //REPLACE THE USERNAME ABOVE WITH WHATEVER USERNAME YOU WANT // REMEMBER THAT USERNAME //
