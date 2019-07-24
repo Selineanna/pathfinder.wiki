@@ -30,7 +30,10 @@ cd /etc/php/7.2/cli
 
 sudo nano php.ini
 
-FIND ;extension list and remove ; in front of extension=mbstring, extension=gd2, extension=mysqli, extension=curl, extension=pdo_mysqli
+FIND (CTRL + W, and type ;ext) ;extension list and remove ; in front of extension=mbstring, extension=gd2, extension=mysqli, extension=curl, extension=pdo_mysqli
+
+Find max_input_vars, and change the number to 3000
+
 
 Save (F2)
 
@@ -47,7 +50,7 @@ wget https://gist.githubusercontent.com/Selineanna/f0e7b21bff63d1e01f36827dc2e64
 
 sudo nano pathfinder.conf
 
-//REPLACE THE DOMAIN IN THE CONFIG FILE WITH YOURS//
+//REPLACE THE DOMAIN IN THE CONFIG FILE WITH YOURS// It does not have to use http, or https here//
 
 F2 TO SAVE
 
@@ -80,8 +83,12 @@ FLUSH PRIVILEGES;
 
 \q          // this will exit out of mysql
 
+#######################################################################################################              
+[MAKE YOUR APP HERE](https://developers.eveonline.com/) WE WILL USE THIS IN THE NEXT STEP                            
 
-[MAKE YOUR APP HERE](https://developers.eveonline.com/) WE WILL USE THIS IN THE NEXT STEP
+CALLBACK URL SHOULD BE https://mydomain.com/sso/callbackAuthorization OR IF IT IS ON A SUBDOMAIN (example:                pathfinder.mydomain.com) THEN MAKE IT https://pathfinder.mydomain.com/sso/callbackAuthorization                                       
+                                                                                                                     
+#######################################################################################################
 
 cd /var/www/pathfinder/app
 
@@ -132,6 +139,8 @@ sudo service nginx restart
 //SCROLL DOWN TO ADMINISTRATOR AND IMPORT STRUCTURE DATA, AND SHIPS DATA
 
 //ONCE DONE DO THE FOLLOWING
+
+## DO NOT TRY TO LOG IN USING SSO JUST YET ##
 
 cd /var/www/pathfinder/export/sql
 
