@@ -100,7 +100,9 @@ sudo nano environment.ini
 
 //EXAMPLE BELOW//
 
- URL                         =   http://staymadandstaybad.com
+ URL                         =   https://staymadandstaybad.com
+
+OR https://pathfinder.staymandandstaybad.com
 
 //MAKE SURE TO MATCH THE URL EXACTLY WITH THE EVE DEVELOPERS APP //
 
