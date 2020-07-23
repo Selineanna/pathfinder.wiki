@@ -60,7 +60,7 @@ cd /var/www
 
 chown -R www-data:www-data pathfinder/*
 
-sudo nano /etc/php/7.2/fpm/php.ini //DO THE SAME AS ABOVE
+sudo nano /etc/php/7.4/fpm/php.ini //DO THE SAME AS ABOVE
 
 sudo apt install mysql-server
 
