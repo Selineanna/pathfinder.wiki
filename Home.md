@@ -8,7 +8,7 @@ apt upgrade
 
 apt install nginx 
 
-apt install php7.2-curl php7.2-mbstring php7.2-dom php7.2-gd unzip apache2-utils php7.2-mysql
+sudo apt install php7.4-curl php7.4-mbstring php7.4-dom php7.4-gd unzip apache2-utils php7.4-mysql
 
 apt install composer
 
@@ -26,7 +26,7 @@ cd public
 
 mkdir logs
 
-cd /etc/php/7.2/cli
+cd /etc/php/7.4/cli
 
 sudo nano php.ini
 
@@ -54,7 +54,7 @@ sudo nano pathfinder.conf
 
 F2 TO SAVE
 
-sudo apt install php7.2-fpm
+sudo apt install php7.4-fpm
 
 cd /var/www
 
