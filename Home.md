@@ -30,8 +30,9 @@ cd /etc/php/7.4/cli
 
 sudo nano php.ini
 
+FIND (CTRL + W, and type ;ext) ;extension list and remove ; in front of extension=mbstring, extension=gd2, extension=mysqli, extension=curl, extension=pdo_mysqli
 
-Find (CTRL + W in nano) max_input_vars, and change the number to 3000
+Find max_input_vars, and change the number to 3000
 
 
 Save (F2)
