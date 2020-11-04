@@ -162,8 +162,17 @@ F2 TO SAVE
 
 
 
+CRON:
+
+https://github.com/exodus4d/pathfinder/wiki/Cronjob
+
+_**Important: Block user access to [YOUR_DOMAIN]/cron (e.g. by a .htaccess file). Crontab will trigger index.php bei CLI. If you don´t want to use .htaccess files (e.g. using Nginx server), you could alternatively edit cron.ini end set "web" access to "false.**_
+
+
 
 LET'S ENCRYPT INSTRUCTIONS
+
+CERTBOT IS INSTALLED AS A SNAP NOW, IGNORE THE STUFF BELOW, BUT IT'LL STAY FOR REFERENCE.
 
 sudo apt-get update
 
